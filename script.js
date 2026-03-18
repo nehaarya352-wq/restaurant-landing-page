@@ -23,3 +23,8 @@ cards.forEach(card => {
   card.style.transform = "translateY(50px)";
   card.style.transition = "0.5s";
 });
+document.querySelectorAll(".order-btn").forEach(button => {
+  button.addEventListener("click", () => {
+    alert("Order feature coming soon!");
+  });
+});
